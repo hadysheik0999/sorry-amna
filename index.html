@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Amna ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;padding:20px 14px;min-height:100vh;
+ display:flex;align-items:center;justify-content:center;
+ font-family:Georgia,serif;color:#74384d;
+ background:linear-gradient(135deg,#ffe5ef,#fff3f6,#ffd9e7);
+}
+.card{
+ width:100%;max-width:620px;text-align:center;
+ padding:30px 22px;border-radius:30px;
+ background:#fffdfd;box-shadow:0 18px 55px #bd668433;
+}
+.heart{font-size:65px;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+h1{color:#c34f78;font-size:clamp(27px,7vw,38px)}
+p{font-size:17px;line-height:1.85}
+button{
+ border:0;border-radius:35px;padding:15px 23px;
+ margin:8px 5px;font-size:16px;font-weight:bold;
+ cursor:pointer;background:#df5689;color:white;
+}
+.secondary{background:#ffe1eb;color:#a84268}
+.hidden{display:none}
+.letter{
+ text-align:left;background:#fff6fa;
+ border:1px dashed #e7a0b8;border-radius:20px;
+ padding:20px;line-height:1.9;font-size:16px;
+}
+.letter p{margin-bottom:18px}
+.subject{color:#a84268;font-weight:bold;margin:22px 0;line-height:1.7}
+.sign{text-align:right;font-weight:bold}
+.meta{
+ text-align:left;background:#fff1f6;
+ border-radius:15px;padding:15px;
+ line-height:1.8;margin:20px 0;
+}
+#response{margin-top:15px;color:#b4446d;font-weight:bold;line-height:1.7}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<!-- PAGE 1: SORRY -->
+
+<section id="page1">
+<div class="heart">💗</div>
+<p>A little message made with care</p>
+<h1>I'm Sorry, Amna!</h1>
+<p>
+I know things may not feel okay right now.
+<br>Can you give me a moment?
+</p>
+<button onclick="nextPage('page2')">
+Open My Heart 🥺
+</button>
+</section>
+
+
+<!-- PAGE 2: APPLICATION -->
+
+<section id="page2" class="hidden">
+
+<div class="heart">💌</div>
+<p>A heartfelt application</p>
+<h1>Application for Forgiveness</h1>
+<p>Specially Written For Amna ❤️</p>
+
+<div class="meta">
+<strong>To,</strong><br>
+The Most Special Person,<br>
+Amna ❤️
+</div>
+
+<div class="subject">
+Subject: Application for Forgiveness Due to Jealousy and Possessiveness.
+</div>
+
+<div class="letter">
+
+<p><strong>Respected Amna,</strong></p>
+
+<p>
+With due respect, I beg to say that I am extremely
+sorry for my behaviour.
+</p>
+
+<p>
+Actually, you were busy with your cousins, and I
+understand that you have your own family and
+people to spend time with. But because some boys
+were also among your cousins, I started feeling
+jealous.
+</p>
+
+<p>
+I know that you have every right to enjoy your
+time with your family, but sometimes love makes
+a person a little possessive. I couldn't handle
+my emotions properly.
+</p>
+
+<p>
+Moreover, when I saw the picture you had posted
+on your Instagram, I felt uncomfortable because
+I thought someone was looking at you in a way
+that made me jealous.
+</p>
+
+<p>
+Honestly, I couldn't control my tears that day,
+and I couldn't stop myself from crying.
+</p>
+
+<p>
+Amna, please understand that my jealousy doesn't
+mean I want to restrict your freedom. I know
+that being possessive doesn't mean I can question
+your choices or stop you from enjoying your life.
+</p>
+
+<p>
+I sincerely apologise if my behaviour hurt you.
+I promise to work on my emotions and communicate
+with you more calmly.
+</p>
+
+<p>
+<strong>
+Therefore, I kindly request you to accept my
+apology whenever you feel ready and give this
+poor applicant one chance to make things better.
+</strong> 🥺
+</p>
+
+<p>I shall be very thankful to you.</p>
+
+<div class="sign">
+Yours sincerely,<br>
+Hadi ❤️
+</div>
+</div>
+
+<div class="meta">
+<strong>Applicant's Status:</strong> Missing Amna 🥺<br>
+<strong>Requested Leave:</strong> From Anger ❤️<br>
+<strong>Reason:</strong> Hoping to see her smile again. 🌷
+</div>
+
+<button onclick="nextPage('page3')">
+Next Page ❤️
+</button>
+
+</section>
+
+
+<!-- PAGE 3: MAKE PEACE -->
+
+<section id="page3" class="hidden">
+
+<div class="heart">🥺</div>
+<h1>Can We Make Peace?</h1>
+
+<p>
+I hope a smile finds its way back to you.
+<br>
+Will you forgive me when you're ready?
+</p>
+
+<button onclick="yesAnswer()">
+Yes ❤️
+</button>
+
+<button class="secondary" onclick="noAnswer()">
+Not Yet 🥺
+</button>
+
+<div id="response"></div>
+
+</section>
+
+</div>
+
+<script>
+
+function nextPage(id){
+ document.querySelectorAll('section').forEach(page=>{
+  page.classList.add('hidden');
+ });
+ document.getElementById(id).classList.remove('hidden');
+ window.scrollTo(0,0);
+}
+
+function yesAnswer(){
+ document.getElementById('response').innerHTML=
+ "Thank you, Amna! ❤️<br>I'll keep trying to do better. You mean so much to me. 🌷";
+}
+
+function noAnswer(){
+ document.getElementById('response').innerHTML=
+ "That's okay, Amna. Take your time. I'll respect your feelings and wait until you're ready. 🥺❤️";
+}
+
+</script>
+
+</body>
+</html>
